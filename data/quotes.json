@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T05:38:59+08:00",
+  "generatedAt": "2026-12-01T19:09:05+08:00",
   "status": "ok",
   "quotes": {
     "02318": {
@@ -53,11 +53,11 @@
       "updatedAt": "2026-12-01T05:38:59+08:00"
     },
     "XOM": {
-      "price": 160.18,
-      "tradeDate": "2026-11-27",
+      "price": 161.5,
+      "tradeDate": "2026-11-30",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-11-30T11:40:03+08:00"
+      "updatedAt": "2026-12-01T19:09:05+08:00"
     },
     "09633": {
       "price": 46.46,
@@ -95,116 +95,116 @@
       "updatedAt": "2026-12-01T05:38:59+08:00"
     },
     "VZ": {
-      "price": 47.54,
-      "tradeDate": "2026-11-27",
+      "price": 47.25,
+      "tradeDate": "2026-11-30",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-11-30T11:40:03+08:00"
+      "updatedAt": "2026-12-01T19:09:05+08:00"
     },
     "CMCSA": {
-      "price": 26.08,
-      "tradeDate": "2026-11-27",
+      "price": 25.6,
+      "tradeDate": "2026-11-30",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-11-30T11:40:03+08:00"
+      "updatedAt": "2026-12-01T19:09:05+08:00"
     },
     "NKE": {
-      "price": 37.32,
-      "tradeDate": "2026-11-27",
+      "price": 36.27,
+      "tradeDate": "2026-11-30",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-11-30T11:40:03+08:00"
+      "updatedAt": "2026-12-01T19:09:05+08:00"
     },
     "PRU": {
-      "price": 122.07,
-      "tradeDate": "2026-11-27",
+      "price": 121.37,
+      "tradeDate": "2026-11-30",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-11-30T11:40:03+08:00"
+      "updatedAt": "2026-12-01T19:09:05+08:00"
     },
     "TROW": {
-      "price": 106.57,
-      "tradeDate": "2026-11-27",
+      "price": 105.25,
+      "tradeDate": "2026-11-30",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-11-30T11:40:03+08:00"
+      "updatedAt": "2026-12-01T19:09:05+08:00"
     },
     "BBY": {
-      "price": 104.18,
-      "tradeDate": "2026-11-27",
+      "price": 102.75,
+      "tradeDate": "2026-11-30",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-11-30T11:40:03+08:00"
+      "updatedAt": "2026-12-01T19:09:05+08:00"
     },
     "DKS": {
-      "price": 164.41,
-      "tradeDate": "2026-11-27",
+      "price": 150.55,
+      "tradeDate": "2026-11-30",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-11-30T11:40:03+08:00"
+      "updatedAt": "2026-12-01T19:09:05+08:00"
     },
     "MAIN": {
-      "price": 58.12,
-      "tradeDate": "2026-11-27",
+      "price": 57.76,
+      "tradeDate": "2026-11-30",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-11-30T11:40:03+08:00"
+      "updatedAt": "2026-12-01T19:09:05+08:00"
     },
     "SON": {
-      "price": 49.09,
-      "tradeDate": "2026-11-27",
+      "price": 48.43,
+      "tradeDate": "2026-11-30",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-11-30T11:40:03+08:00"
+      "updatedAt": "2026-12-01T19:09:05+08:00"
     },
     "LCII": {
-      "price": 105.94,
-      "tradeDate": "2026-11-27",
+      "price": 105.18,
+      "tradeDate": "2026-11-30",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-11-30T11:40:03+08:00"
+      "updatedAt": "2026-12-01T19:09:05+08:00"
     },
     "PEBO": {
-      "price": 37.6,
-      "tradeDate": "2026-11-27",
+      "price": 37.12,
+      "tradeDate": "2026-11-30",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-11-30T11:40:03+08:00"
+      "updatedAt": "2026-12-01T19:09:05+08:00"
     },
     "DGICA": {
-      "price": 18.92,
-      "tradeDate": "2026-11-27",
+      "price": 18.43,
+      "tradeDate": "2026-11-30",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-11-30T11:40:03+08:00"
+      "updatedAt": "2026-12-01T19:09:05+08:00"
     },
     "FNLC": {
-      "price": 36.37,
-      "tradeDate": "2026-11-27",
+      "price": 35.62,
+      "tradeDate": "2026-11-30",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-11-30T11:40:03+08:00"
+      "updatedAt": "2026-12-01T19:09:05+08:00"
     },
     "SHOE": {
-      "price": 11.34,
-      "tradeDate": "2026-11-27",
+      "price": 11.08,
+      "tradeDate": "2026-11-30",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-11-30T11:40:03+08:00"
+      "updatedAt": "2026-12-01T19:09:05+08:00"
     },
     "RGCO": {
-      "price": 21.7,
-      "tradeDate": "2026-11-27",
+      "price": 21.9,
+      "tradeDate": "2026-11-30",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-11-30T11:40:03+08:00"
+      "updatedAt": "2026-12-01T19:09:05+08:00"
     },
     "HARL": {
       "price": 33.99,
-      "tradeDate": "2026-11-27",
+      "tradeDate": "2026-11-30",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-11-30T11:40:03+08:00"
+      "updatedAt": "2026-12-01T19:09:05+08:00"
     },
     "600036": {
       "price": 41.99,
