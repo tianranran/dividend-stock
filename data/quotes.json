@@ -1,56 +1,56 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T15:03:24+08:00",
+  "generatedAt": "2026-12-10T07:41:15+08:00",
   "status": "ok",
   "quotes": {
     "02318": {
-      "price": 51.9,
-      "tradeDate": "2026-12-08",
+      "price": 51.55,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "00941": {
-      "price": 77.5,
-      "tradeDate": "2026-12-08",
+      "price": 77.65,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "00270": {
-      "price": 6.925,
-      "tradeDate": "2026-12-08",
+      "price": 6.96,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "600690": {
-      "price": 22.81,
-      "tradeDate": "2026-12-08",
+      "price": 22.63,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "00728": {
-      "price": 4.345,
-      "tradeDate": "2026-12-08",
+      "price": 4.33,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "01209": {
-      "price": 39.38,
-      "tradeDate": "2026-12-08",
+      "price": 38.46,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "00883": {
-      "price": 21.34,
-      "tradeDate": "2026-12-08",
+      "price": 21.52,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "XOM": {
       "price": 162.74,
@@ -60,39 +60,39 @@
       "updatedAt": "2026-12-09T15:03:24+08:00"
     },
     "09633": {
-      "price": 47.06,
-      "tradeDate": "2026-12-08",
+      "price": 47.74,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "00291": {
-      "price": 22.54,
-      "tradeDate": "2026-12-08",
+      "price": 22.22,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "02313": {
-      "price": 43.0,
-      "tradeDate": "2026-12-08",
+      "price": 42.46,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "00762": {
-      "price": 5.205,
-      "tradeDate": "2026-12-08",
+      "price": 5.135,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "000333": {
-      "price": 92.72,
-      "tradeDate": "2026-12-08",
+      "price": 92.6,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "VZ": {
       "price": 49.03,
@@ -207,235 +207,235 @@
       "updatedAt": "2026-12-09T15:03:24+08:00"
     },
     "600036": {
-      "price": 42.27,
-      "tradeDate": "2026-12-08",
+      "price": 42.56,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "600919": {
-      "price": 13.63,
-      "tradeDate": "2026-12-08",
+      "price": 13.59,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "600887": {
-      "price": 34.6,
-      "tradeDate": "2026-12-08",
+      "price": 34.41,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "600039": {
-      "price": 8.72,
-      "tradeDate": "2026-12-08",
+      "price": 8.76,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "601077": {
-      "price": 7.06,
-      "tradeDate": "2026-12-08",
+      "price": 7.03,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "600282": {
-      "price": 4.58,
-      "tradeDate": "2026-12-08",
+      "price": 4.73,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "600012": {
-      "price": 17.71,
-      "tradeDate": "2026-12-08",
+      "price": 17.52,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "601000": {
-      "price": 5.29,
-      "tradeDate": "2026-12-08",
+      "price": 5.14,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "000951": {
-      "price": 18.68,
-      "tradeDate": "2026-12-08",
+      "price": 18.42,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "603899": {
-      "price": 24.08,
-      "tradeDate": "2026-12-08",
+      "price": 23.78,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "000719": {
-      "price": 12.56,
-      "tradeDate": "2026-12-08",
+      "price": 12.75,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "002911": {
-      "price": 12.03,
-      "tradeDate": "2026-12-08",
+      "price": 12.18,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "002003": {
-      "price": 13.45,
-      "tradeDate": "2026-12-08",
+      "price": 12.92,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "000690": {
-      "price": 5.8,
-      "tradeDate": "2026-12-08",
+      "price": 5.66,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "601900": {
-      "price": 14.91,
-      "tradeDate": "2026-12-08",
+      "price": 15.06,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "600480": {
-      "price": 7.29,
-      "tradeDate": "2026-12-08",
+      "price": 7.34,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "002588": {
-      "price": 7.85,
-      "tradeDate": "2026-12-08",
+      "price": 7.77,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "002533": {
-      "price": 10.61,
-      "tradeDate": "2026-12-08",
+      "price": 10.49,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "002154": {
-      "price": 3.32,
-      "tradeDate": "2026-12-08",
+      "price": 3.27,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "02328": {
-      "price": 16.92,
-      "tradeDate": "2026-12-08",
+      "price": 16.73,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "00006": {
-      "price": 66.6,
-      "tradeDate": "2026-12-08",
+      "price": 66.7,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "03808": {
-      "price": 32.6,
-      "tradeDate": "2026-12-08",
+      "price": 32.88,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "00257": {
-      "price": 5.235,
-      "tradeDate": "2026-12-08",
+      "price": 5.165,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "00631": {
-      "price": 6.755,
-      "tradeDate": "2026-12-08",
+      "price": 6.665,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "03320": {
       "price": 4.42,
-      "tradeDate": "2026-12-08",
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "01882": {
-      "price": 17.33,
-      "tradeDate": "2026-12-08",
+      "price": 17.61,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "02356": {
-      "price": 13.8,
-      "tradeDate": "2026-12-08",
+      "price": 13.66,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "00440": {
-      "price": 41.12,
-      "tradeDate": "2026-12-08",
+      "price": 40.56,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "00856": {
-      "price": 6.72,
-      "tradeDate": "2026-12-08",
+      "price": 6.675,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "01681": {
-      "price": 15.92,
-      "tradeDate": "2026-12-08",
+      "price": 15.97,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "00506": {
-      "price": 3.795,
-      "tradeDate": "2026-12-08",
+      "price": 3.74,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "02722": {
-      "price": 1.1,
-      "tradeDate": "2026-12-08",
+      "price": 1.115,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     },
     "02199": {
-      "price": 2.58,
-      "tradeDate": "2026-12-08",
+      "price": 2.75,
+      "tradeDate": "2026-12-09",
       "source": "tencent",
       "status": "ok",
-      "updatedAt": "2026-12-09T04:49:12+08:00"
+      "updatedAt": "2026-12-10T07:41:15+08:00"
     }
   }
 }
