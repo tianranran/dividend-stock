@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T09:52:01+08:00",
-  "status": "ok",
+  "generatedAt": "2026-12-14T18:10:02+08:00",
+  "status": "partial",
   "quotes": {
     "02318": {
       "price": 51.25,
@@ -53,11 +53,11 @@
       "updatedAt": "2026-12-12T09:52:01+08:00"
     },
     "XOM": {
-      "price": 161.01,
-      "tradeDate": "2026-12-10",
+      "price": 152.54,
+      "tradeDate": "2026-12-11",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-12-11T19:44:51+08:00"
+      "updatedAt": "2026-12-14T18:10:02+08:00"
     },
     "09633": {
       "price": 48.8,
@@ -95,116 +95,119 @@
       "updatedAt": "2026-12-12T09:52:01+08:00"
     },
     "VZ": {
-      "price": 48.01,
-      "tradeDate": "2026-12-10",
+      "price": 47.93,
+      "tradeDate": "2026-12-11",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-12-11T19:44:51+08:00"
+      "updatedAt": "2026-12-14T18:10:02+08:00"
     },
     "CMCSA": {
-      "price": 26.28,
-      "tradeDate": "2026-12-10",
+      "price": 26.38,
+      "tradeDate": "2026-12-11",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-12-11T19:44:51+08:00"
+      "updatedAt": "2026-12-14T18:10:02+08:00"
     },
     "NKE": {
-      "price": 34.09,
-      "tradeDate": "2026-12-10",
+      "price": 34.16,
+      "tradeDate": "2026-12-11",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-12-11T19:44:51+08:00"
+      "updatedAt": "2026-12-14T18:10:02+08:00"
     },
     "PRU": {
-      "price": 109.08,
-      "tradeDate": "2026-12-10",
+      "price": 105.94,
+      "tradeDate": "2026-12-11",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-12-11T19:44:51+08:00"
+      "updatedAt": "2026-12-14T18:10:02+08:00"
     },
     "TROW": {
-      "price": 97.44,
-      "tradeDate": "2026-12-10",
+      "price": 96.2,
+      "tradeDate": "2026-12-11",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-12-11T19:44:51+08:00"
+      "updatedAt": "2026-12-14T18:10:02+08:00"
     },
     "BBY": {
-      "price": 99.23,
-      "tradeDate": "2026-12-10",
+      "price": 97.54,
+      "tradeDate": "2026-12-11",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-12-11T19:44:51+08:00"
+      "updatedAt": "2026-12-14T18:10:02+08:00"
     },
     "DKS": {
-      "price": 130.07,
-      "tradeDate": "2026-12-10",
+      "price": 133.66,
+      "tradeDate": "2026-12-11",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-12-11T19:44:51+08:00"
+      "updatedAt": "2026-12-14T18:10:02+08:00"
     },
     "MAIN": {
-      "price": 55.81,
-      "tradeDate": "2026-12-10",
+      "price": 55.93,
+      "tradeDate": "2026-12-11",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-12-11T19:44:51+08:00"
+      "updatedAt": "2026-12-14T18:10:02+08:00"
     },
     "SON": {
-      "price": 45.97,
-      "tradeDate": "2026-12-10",
+      "price": 46.6,
+      "tradeDate": "2026-12-11",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-12-11T19:44:51+08:00"
+      "updatedAt": "2026-12-14T18:10:02+08:00"
     },
     "LCII": {
-      "price": 102.53,
-      "tradeDate": "2026-12-10",
+      "price": 101.87,
+      "tradeDate": "2026-12-11",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-12-11T19:44:51+08:00"
+      "updatedAt": "2026-12-14T18:10:02+08:00"
     },
     "PEBO": {
-      "price": 34.15,
-      "tradeDate": "2026-12-10",
+      "price": 33.56,
+      "tradeDate": "2026-12-11",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-12-11T19:44:51+08:00"
+      "updatedAt": "2026-12-14T18:10:02+08:00"
     },
     "DGICA": {
-      "price": 17.14,
-      "tradeDate": "2026-12-10",
+      "price": 17.1,
+      "tradeDate": "2026-12-11",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-12-11T19:44:51+08:00"
+      "updatedAt": "2026-12-14T18:10:02+08:00"
     },
     "FNLC": {
-      "price": 32.91,
-      "tradeDate": "2026-12-10",
+      "price": 33.07,
+      "tradeDate": "2026-12-11",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-12-11T19:44:51+08:00"
+      "updatedAt": "2026-12-14T18:10:02+08:00"
     },
     "SHOE": {
-      "price": 9.56,
-      "tradeDate": "2026-12-10",
+      "price": 10.16,
+      "tradeDate": "2026-12-11",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-12-11T19:44:51+08:00"
+      "updatedAt": "2026-12-14T18:10:02+08:00"
     },
     "RGCO": {
       "price": 21.1,
       "tradeDate": "2026-12-10",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-12-11T19:44:51+08:00"
+      "updatedAt": "2026-12-11T19:44:51+08:00",
+      "lastAttemptAt": "2026-12-14T18:10:02+08:00",
+      "lastAttemptStatus": "suspicious",
+      "candidatePrice": 25.36
     },
     "HARL": {
-      "price": 33.96,
-      "tradeDate": "2026-12-10",
+      "price": 33.7,
+      "tradeDate": "2026-12-11",
       "source": "yahoo",
       "status": "ok",
-      "updatedAt": "2026-12-11T19:44:51+08:00"
+      "updatedAt": "2026-12-14T18:10:02+08:00"
     },
     "600036": {
       "price": 42.51,
@@ -437,5 +440,8 @@
       "status": "ok",
       "updatedAt": "2026-12-12T09:52:01+08:00"
     }
-  }
+  },
+  "warnings": [
+    "RGCO: 21.1 -> 25.36 (20.2%)"
+  ]
 }
