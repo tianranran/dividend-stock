@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T00:42:39+08:00",
+  "generatedAt": "2027-01-01T11:08:17+08:00",
   "status": "ok",
   "errors": [],
   "dividends": {
@@ -251,13 +251,13 @@
           4.0
         ],
         [
-          "26YTD",
+          2026,
           4.16
         ]
       ],
       "source": "yahoo-dividend-events",
       "status": "ok",
-      "updatedAt": "2026-12-31T10:59:20+08:00",
+      "updatedAt": "2027-01-01T11:08:17+08:00",
       "warnings": []
     },
     "09633": {
@@ -447,13 +447,13 @@
           2.724
         ],
         [
-          "26YTD",
+          2026,
           2.814
         ]
       ],
       "source": "yahoo-dividend-events",
       "status": "ok",
-      "updatedAt": "2026-12-31T10:59:20+08:00",
+      "updatedAt": "2027-01-01T11:08:17+08:00",
       "warnings": []
     },
     "CMCSA": {
@@ -479,13 +479,13 @@
           1.2184
         ],
         [
-          "26YTD",
+          2026,
           1.32
         ]
       ],
       "source": "yahoo-dividend-events",
       "status": "ok",
-      "updatedAt": "2026-12-31T10:59:20+08:00",
+      "updatedAt": "2027-01-01T11:08:17+08:00",
       "warnings": []
     },
     "NKE": {
@@ -511,13 +511,13 @@
           1.61
         ],
         [
-          "26YTD",
+          2026,
           1.64
         ]
       ],
       "source": "yahoo-dividend-events",
       "status": "ok",
-      "updatedAt": "2026-12-31T10:59:20+08:00",
+      "updatedAt": "2027-01-01T11:08:17+08:00",
       "warnings": []
     },
     "PRU": {
@@ -543,13 +543,13 @@
           5.4
         ],
         [
-          "26YTD",
+          2026,
           5.6
         ]
       ],
       "source": "yahoo-dividend-events",
       "status": "ok",
-      "updatedAt": "2026-12-31T10:59:20+08:00",
+      "updatedAt": "2027-01-01T11:08:17+08:00",
       "warnings": []
     },
     "TROW": {
@@ -575,13 +575,13 @@
           5.08
         ],
         [
-          "26YTD",
+          2026,
           5.2
         ]
       ],
       "source": "yahoo-dividend-events",
       "status": "ok",
-      "updatedAt": "2026-12-31T10:59:20+08:00",
+      "updatedAt": "2027-01-01T11:08:17+08:00",
       "warnings": []
     },
     "BBY": {
@@ -607,13 +607,13 @@
           3.8
         ],
         [
-          "26YTD",
+          2026,
           3.84
         ]
       ],
       "source": "yahoo-dividend-events",
       "status": "ok",
-      "updatedAt": "2026-12-31T10:59:20+08:00",
+      "updatedAt": "2027-01-01T11:08:17+08:00",
       "warnings": []
     },
     "DKS": {
@@ -639,13 +639,13 @@
           4.852
         ],
         [
-          "26YTD",
+          2026,
           5.0
         ]
       ],
       "source": "yahoo-dividend-events",
       "status": "ok",
-      "updatedAt": "2026-12-31T10:59:20+08:00",
+      "updatedAt": "2027-01-01T11:08:17+08:00",
       "warnings": []
     },
     "MAIN": {
@@ -671,13 +671,13 @@
           4.23
         ],
         [
-          "26YTD",
+          2026,
           4.35
         ]
       ],
       "source": "yahoo-dividend-events",
       "status": "ok",
-      "updatedAt": "2026-12-31T10:59:20+08:00",
+      "updatedAt": "2027-01-01T11:08:17+08:00",
       "warnings": []
     },
     "SON": {
@@ -703,13 +703,13 @@
           2.11
         ],
         [
-          "26YTD",
+          2026,
           2.15
         ]
       ],
       "source": "yahoo-dividend-events",
       "status": "ok",
-      "updatedAt": "2026-12-31T10:59:20+08:00",
+      "updatedAt": "2027-01-01T11:08:17+08:00",
       "warnings": []
     },
     "LCII": {
@@ -735,13 +735,13 @@
           4.6
         ],
         [
-          "26YTD",
+          2026,
           4.6
         ]
       ],
       "source": "yahoo-dividend-events",
       "status": "ok",
-      "updatedAt": "2026-12-31T10:59:20+08:00",
+      "updatedAt": "2027-01-01T11:08:17+08:00",
       "warnings": []
     },
     "PEBO": {
@@ -767,13 +767,13 @@
           1.63
         ],
         [
-          "26YTD",
+          2026,
           1.67
         ]
       ],
       "source": "yahoo-dividend-events",
       "status": "ok",
-      "updatedAt": "2026-12-31T10:59:20+08:00",
+      "updatedAt": "2027-01-01T11:08:17+08:00",
       "warnings": []
     },
     "DGICA": {
@@ -799,13 +799,13 @@
           0.722
         ],
         [
-          "26YTD",
+          2026,
           0.762
         ]
       ],
       "source": "yahoo-dividend-events",
       "status": "ok",
-      "updatedAt": "2026-12-31T10:59:20+08:00",
+      "updatedAt": "2027-01-01T11:08:17+08:00",
       "warnings": []
     },
     "FNLC": {
@@ -831,13 +831,13 @@
           1.46
         ],
         [
-          "26YTD",
+          2026,
           1.5
         ]
       ],
       "source": "yahoo-dividend-events",
       "status": "ok",
-      "updatedAt": "2026-12-31T10:59:20+08:00",
+      "updatedAt": "2027-01-01T11:08:17+08:00",
       "warnings": []
     },
     "SHOE": {
@@ -863,13 +863,13 @@
           0.585
         ],
         [
-          "26YTD",
+          2026,
           0.66
         ]
       ],
       "source": "yahoo-dividend-events",
       "status": "ok",
-      "updatedAt": "2026-12-31T10:59:20+08:00",
+      "updatedAt": "2027-01-01T11:08:17+08:00",
       "warnings": []
     },
     "RGCO": {
@@ -895,13 +895,13 @@
           0.832
         ],
         [
-          "26YTD",
+          2026,
           0.872
         ]
       ],
       "source": "yahoo-dividend-events",
       "status": "ok",
-      "updatedAt": "2026-12-31T10:59:20+08:00",
+      "updatedAt": "2027-01-01T11:08:17+08:00",
       "warnings": []
     },
     "HARL": {
@@ -927,13 +927,13 @@
           1.32
         ],
         [
-          "26YTD",
+          2026,
           1.4
         ]
       ],
       "source": "yahoo-dividend-events",
       "status": "ok",
-      "updatedAt": "2026-12-31T10:59:20+08:00",
+      "updatedAt": "2027-01-01T11:08:17+08:00",
       "warnings": []
     },
     "600036": {
